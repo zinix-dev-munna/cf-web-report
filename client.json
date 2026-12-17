@@ -1,0 +1,1 @@
+{"client_id": "https://cdn.jsdelivr.net/gh/zinix-dev-munna/cf-web-report@main/client.json", "client_name": "CF Reporting", "redirect_uris": ["https://example.com/cf-cb"], "grant_types": ["authorization_code", "refresh_token"], "response_types": ["code"], "token_endpoint_auth_method": "none"}
